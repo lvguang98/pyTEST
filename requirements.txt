@@ -1,0 +1,26 @@
+# 建议将PyQt5相关包放在最前面
+PyQt5_sip==12.17.0        # sip是基础，理论上应该最先安装
+PyQt5==5.15.11
+PyQt5-Qt5==5.15.2         # 这个通常会被PyQt5自动带起来，写明版本更保险
+
+# 然后是其他依赖
+numpy==1.26.4             # 另一个包含C扩展的重要包
+pandas==2.0.3
+lxml==5.3.1               # 包含C扩展，处理XML和HTML非常快
+openpyxl==3.1.5
+et_xmlfile==2.0.0
+
+# 以下是纯Python包，安装顺序影响不大
+python-docx==1.1.2
+docxtpl==0.19.1
+docxcompose==1.4.0
+Jinja2==3.1.6
+MarkupSafe==3.0.2
+babel==2.17.0
+python-dateutil==2.9.0.post0
+pytz==2025.2
+tzdata==2025.2
+pywin32==310
+six==1.17.0
+typing_extensions==4.13.0
+
